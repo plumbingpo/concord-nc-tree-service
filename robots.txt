@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://concordtreeguys.com/sitemap.xml
